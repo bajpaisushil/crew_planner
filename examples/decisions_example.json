@@ -1,0 +1,16 @@
+{
+  "legs": [
+    { "id": "L1", "origin": "M", "destination": "N", "depart": 10, "arrive": 40 },
+    { "id": "L2", "origin": "N", "destination": "P", "depart": 55, "arrive": 80 },
+    { "id": "L3", "origin": "N", "destination": "Q", "depart": 60, "arrive": 85 }
+  ],
+  "proposals": {
+    "D1": ["L1", "L2"],
+    "D2": ["L1", "L3"],
+    "D3": ["L3"],
+    "D4": ["L2"]
+  },
+  "updates": [
+    { "name": "late-L1", "leg": "L1", "depart": 10, "arrive": 45 }
+  ]
+}
